@@ -2,7 +2,7 @@
 created_at: 2026-12-01 09:49:26 +0100
 author: Paweł Dąbrowski
 tags: ['rails', 'motivation', 'ai', 'domain-driven design']
-publish: false
+publish: true
 ---
 
 # Closer to the business, further from the Rails way
