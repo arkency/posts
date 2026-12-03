@@ -2,7 +2,7 @@
 created_at: 2026-12-03 01:31:07 +0100
 author: Andrzej Krzywda
 tags: ['ruby', 'rust', 'ai']
-publish: false
+publish: true
 ---
 
 # I'm not convinced by Rust in 2026
