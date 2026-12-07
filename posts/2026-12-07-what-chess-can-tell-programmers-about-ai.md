@@ -2,7 +2,7 @@
 created_at: 2026-12-07 22:45:00 +0100
 author: Andrzej Krzywda
 tags: ['ai', 'chess', 'programming']
-publish: false
+publish: true
 ---
 
 # What chess can tell programmers about AI
