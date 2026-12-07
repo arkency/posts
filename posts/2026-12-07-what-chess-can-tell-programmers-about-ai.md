@@ -13,6 +13,10 @@ I often compare what is happening with AI in programming to what happened in the
 
 First things first: chess and programming are very different, so not every comparison makes sense. Still, I think it's worth thinking about, because some interesting things happened in chess that may or may not happen in programming.
 
+<img src="<%= src_fit("chess-and-ai/andrzej-warsaw-2026-12-07.jpg") %>" width="100%">
+
+*Me today at a chess tournament in Warsaw. Little did I know how crazy this game would become: [a fighting draw against an International Master](https://lichess.org/broadcast/mega-big-norms-warsaw-winter-26-im-b/round-6/IICfhkoM/r7dbPcuc).*
+
 ## Engines
 
 In chess we call AI "engines". Today these are Stockfish or Leela; in the past it was Fritz or Rybka. Engines are not LLMs, but they play the same role in chess that models play in IT.
