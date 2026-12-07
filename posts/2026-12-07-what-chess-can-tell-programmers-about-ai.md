@@ -117,4 +117,6 @@ When engines became stronger than us, people said it was the end of chess. It wa
 
 I still play chess tournaments, even though my phone would beat me every single game. Nobody around me asks anymore whether chess still makes sense. I hope that in ten or fifteen years, we'll talk about programming with AI the same way.
 
-**Discuss on [X](https://x.com/andrzejkrzywda/status/2130074728102817859)**
+---
+
+[Does the chess analogy hold for programming? Let's discuss on X →](https://x.com/andrzejkrzywda/status/2130074728102817859)
