@@ -116,3 +116,5 @@ What I'm most sure about is the lesson from course creators. The winners will be
 When engines became stronger than us, people said it was the end of chess. It wasn't. Chess got bigger, and most of the new money went to people who found new roles around the engine. I don't know if programming will follow the same path, or how long the in-between time will be. But I'd rather prepare for the chess scenario than for the end of programming.
 
 I still play chess tournaments, even though my phone would beat me every single game. Nobody around me asks anymore whether chess still makes sense. I hope that in ten or fifteen years, we'll talk about programming with AI the same way.
+
+**Discuss on [X](https://x.com/andrzejkrzywda/status/2130074728102817859)**
