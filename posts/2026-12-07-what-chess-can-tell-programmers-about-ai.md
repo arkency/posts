@@ -64,6 +64,10 @@ Here's an example from game 11 of the 2026 World Championship, Sindarov–Gukesh
 
 <img src="<%= src_fit("chess-and-ai/sindarov-gukesh-g11-eval-bar.png") %>" width="100%">
 
+Here is the same bar over the whole game:
+
+<img src="<%= src_fit("chess-and-ai/sindarov-gukesh-g11-eval-graph.png") %>" width="100%">
+
 ## New roles
 
 In my circles, slightly more players can make a living from playing chess than before. But if you count everyone who lives from chess, not only players, I'd say it's ten times more people than 15 years ago. I don't have exact numbers; this is what I see around me.
@@ -100,6 +104,8 @@ In programming we struggle with this. Is a project in a better or worse position
 **Hallucinations.** Engines don't hallucinate today, but Leela is built on a neural network, and in the past you could sometimes see something like hallucinations in its play. It grew out of that and is now basically perfect. If there's a lesson here, maybe it's that models in programming will also stop hallucinating at some point.
 
 **The delay.** Engines became stronger than humans around 2000, but the boom happened later, with a delay of 10 or 15 years. Still, I don't think chess ever shrank in that time. Maybe a tiny percentage of people quit because of engines, but it wasn't a real factor. Chess just didn't grow immediately.
+
+<img src="<%= src_fit("chess-and-ai/engines-vs-chess-boom-timeline.png") %>" width="100%">
 
 The bad news for programmers is that we might get an in-between time that chess didn't have: a temporary reset. It's hard to say what will happen, because programming has other factors than AI, like the overhiring of the last years. And chess players mostly don't belong to companies; programmers do. I think people for whom programming matters will keep being programmers, but unfortunately they may not have jobs all the time.
 
