@@ -101,6 +101,8 @@ The closest chess role to a programmer's work is probably the course creator. A 
 
 So for juniors who want to learn things like DDD, I think it's still something you need to learn without AI. Or rather: you can use AI to learn, but you need to be able to explain those concepts without reaching for it.
 
+**New roles.** In chess, AI created roles that didn't exist before. I expect the same in programming, but we are still early, and it's hard to say which ones will appear. My bet is a return to the roots, which today is called a Forward Deployed Engineer: someone who talks to clients and works on the solution together with them. When the engine can produce the moves, the valuable part is knowing which position you want to reach. In software, that knowledge sits with the client, so the programmer has to sit closer to the client too.
+
 **The bar.** I'm not sure what the evaluation bar could be in programming. Chess was better prepared when engines arrived. Even before engines, evaluating a position was fairly clear, just not in numbers: "White is slightly better", "the position is unclear", "Black is winning". Engines turned that into a number. Chess also has a clear signal, win or lose, and that's what let engines learn.
 
 In programming we struggle with this. Is a project in a better or worse position than a month ago? Maybe a set of metrics would tell us, maybe tests, probably observability combined with some other metrics. I don't think we've grown enough to have such a bar yet. We programmers still need to develop our own evaluation function.
