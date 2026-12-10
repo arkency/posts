@@ -70,3 +70,26 @@ I respect the impact it made on the community, even if I didn't agree with all t
 - More developers will start using dozens of concurrent agents at one time and will switch to VMs in the cloud
 - The technology will become more secure - agents discover more vulnerabilities but this is followed up by fixing the fundamentals
 - more AI-boosted Rails projects will come to Arkency for help
+
+---
+
+## Name Surname
+
+### Favourite model / tool / harness
+
+
+
+### Favourite skills
+
+- [skill](https://link) - what it's good for
+
+### Biggest surprise of 2026
+
+
+
+### Favourite conference talk of 2026
+
+[Talk title | Speaker](https://link)
+
+### Predictions for 2027
+
