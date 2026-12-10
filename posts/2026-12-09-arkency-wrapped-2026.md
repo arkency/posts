@@ -39,23 +39,34 @@ I think we'll see more tools for non-coders. There will also be more security "d
 
 ---
 
-## Name Surname
+## Andrzej Krzywda
 
 ### Favourite model / tool / harness
 
-
+Opus 5.5
+The biggest tool winner for me is [Amp](https://ampcode.com/) - it helped me deliver much more with its harness and VM per chat.
 
 ### Favourite skills
 
-- [skill](https://link) - what it's good for
+I don't use too many external skills that much nowadays. The models seem to handle the generic parts well enough for me.
+For my Rails DDD projects, I am quite fond of the skills I created for the ecommerce project.
+- [Rails DDD skills](https://github.com/RailsEventStore/ecommerce/tree/master/.claude/skills) - a skill per read model, domain, process manager, testing etc
 
 ### Biggest surprise of 2026
 
-
+I was always a big fan of developing projects locally and I didn't like the idea of "working in the cloud".
+With [Amp](https://ampcode.com/) it has completely changed. I love the idea that I can run >20 agents for the same project at one time and they don't interfere on my local machine. They spawn a new VM per an agent conversation. This VM is automatically setup with my code, database etc. Which nicely decreases the risk of security issues too. 
+It is still a surprise to me how quickly I converted to this flow and can't imagine going back.
 
 ### Favourite conference talk of 2026
 
-[Talk title | Speaker](https://link)
+[Rails World 2026 Opening Keynote - DHH](https://www.youtube.com/watch?v=vDjW_dRyKXY)
+
+I was sitting there in the second row and felt that a historical moment is happening. This talk took us by surprise.
+I respect the impact it made on the community, even if I didn't agree with all the content.
 
 ### Predictions for 2027
 
+- More developers will start using dozens of concurrent agents at one time and will switch to VMs in the cloud
+- The technology will become more secure - agents discover more vulnerabilities but this is followed up by fixing the fundamentals
+- more AI-boosted Rails projects will come to Arkency for help
