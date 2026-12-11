@@ -73,6 +73,32 @@ I respect the impact it made on the community, even if I didn't agree with all t
 
 ---
 
+## Paweł Dąbrowski
+
+### Favourite model / tool / harness
+
+My favourite model is Opus 5.5. For me, it offers the best balance between quality and cost. At the start of the year I mostly used Cursor, but I've since switched completely to OpenCode, and I'm planning to use OMP more.
+
+### Favourite skills
+
+I don't have a favourite skill. I use a mix of them, but there isn't one I couldn't work without.
+
+### Biggest surprise of 2026
+
+For almost 16 years I followed the Rails Way, but this year was a revolution for me: I switched to DDD and Event Sourcing and haven't looked back since. 2026 is also the year I stopped writing code by hand entirely, and the timing was perfect, because well-applied DDD helps agents respect boundaries and better understand a project's context. The biggest surprise for me was how much all of this changed the way I work.
+
+### Favourite conference talk of 2026
+
+[Rails World 2026 Opening Keynote - DHH](https://www.youtube.com/watch?v=vDjW_dRyKXY)
+
+For me, the opening of Rails World 2026 also marked the end of an era: for Rails, for how we work in general, and for what's now possible. I don't agree with all parts of it, but it's a symbolic talk for me.
+
+### Predictions for 2027
+
+I think more and more developers will invest time in understanding the business domain they work in and focus on providing conditions for AI to write the code.
+
+---
+
 ## Name Surname
 
 ### Favourite model / tool / harness
