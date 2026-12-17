@@ -99,6 +99,31 @@ I think more and more developers will invest time in understanding the business 
 
 ---
 
+## Mirosław Pragłowski
+
+### Favourite model / tool / harness
+
+Model: Opus 5.5, I've tried using Sonnet for some time only until I've switched to higher plan. And the tool: [Amp](https://ampcode.com/) TUI integrated with mu "minions" scripts with [Herdr](https://herdr.dev).
+
+### Favourite skills
+
+- [show-me](https://www.humanlayer.com/blog/show-me-skill) - recommended here already
+- UI: taste.... design... on no... I've just read Korsi's section [impeccable](https://impeccable.style) FTW :)
+- my own skills: `mutant` to validate changes in the Ruby code, `pr-artifacts` to use new GitHub feature and keep concepts & descriptions close to the code changes
+
+### Biggest surprise of 2026
+
+A one year ago I was a sceptic. I have not used AI coding agents almost at all. So the biggest surprise for me is how fast it "clicked" for me, how fast my workflow has changed.
+And the other one... with [Amp](https://ampcode.com/) (and the great customers that allow a lot of freedom) I do not need local development environment almost at all.
+
+### Predictions for 2027
+
+Right now everyone is building its own harness, its own work environment. It makes sense as we still experiment a lot. But I think there some harness & tooling that will be widely
+accepted by the developers will emerge. Some will be focused on specific language / technology. Some will be language agnostics.
+Another thought: tablets with pencils might be quite good tools to do the work - I would definitely try that.
+
+---
+
 ## Name Surname
 
 ### Favourite model / tool / harness
