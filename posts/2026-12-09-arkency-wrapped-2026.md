@@ -124,6 +124,35 @@ Another thought: tablets with pencils might be quite good tools to do the work -
 
 ---
 
+## Łukasz Reszke
+
+### Favourite model / tool / harness
+
+Currently my favourite models are Neon as a default, Haiku as task executor and Sol 6.2 as reviewer. My favourite tools are OhMyPi, Herdr and Waycar.
+I especially enjoy using combo of Herdr + OMP as both are easy to extend and match to my workflow. 
+
+### Favourite skills
+
+I crave visual over text responses. Therefore my favourite skill is already mentioned show-me skill.
+I have my own [extended version](https://github.com/arkency/ddd-es-ws/commit/33554f2952df1fc4115bc0b9f14ff1357235399b) that help me visualize event-driven systems in event storming notation.
+I am still a big fan of event storming and I think it became event more important. 
+
+My second set of fav skills are ones that allow me to manipulate my harness, such as dispatching agents in new herdr session with specific context from main session, etc.  
+
+### Biggest surprise of 2026
+
+Honestly, how good the models got. I totally didn't expect it. Then all consequences that came out of it. Studying diagrams, workflows and high level architecture instead of reading code (well, most of the time).
+
+### Favourite conference talk of 2026
+
+[All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](https://www.youtube.com/watch?v=O_zcc6Xl12g) – why? I generally believe that investment in modernizing and cleaning up system is the best levarage for creating better solutions quickly with AI
+
+### Predictions for 2027
+
+We, software engineers, will have more work than ever.
+
+---
+
 ## Name Surname
 
 ### Favourite model / tool / harness
